@@ -13,3 +13,9 @@ python3 wordcount.py "the quick brown fox"
 ```
 
 It prints the number of words in the input.
+
+### Running tests
+
+```bash
+python3 -m unittest test_wordcount.py
+```
